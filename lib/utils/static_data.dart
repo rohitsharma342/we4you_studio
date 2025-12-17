@@ -117,6 +117,42 @@ class StaticData {
         'Analytics and reporting'
       ],
     ),
+    Service(
+      id: '7',
+      title: 'Video Editing',
+      shortDescription: 'Professional video editing services to bring your stories to life.',
+      fullDescription: 'Our video editing services transform raw footage into compelling visual narratives. We specialize in creating engaging videos for marketing campaigns, social media content, corporate presentations, and brand storytelling that captivate your audience and drive results.',
+      icon: 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=400',
+      mediaGallery: [
+        'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=800',
+        'https://images.unsplash.com/photo-1551818255-e6e10975cd17?w=800',
+      ],
+      keyBenefits: [
+        'Professional video production',
+        'Motion graphics integration',
+        'Color correction & grading',
+        'Audio enhancement',
+        'Multi-platform optimization'
+      ],
+    ),
+    Service(
+      id: '8',
+      title: 'Graphic Designing',
+      shortDescription: 'Creative graphic design solutions that communicate your brand message effectively.',
+      fullDescription: 'Our graphic design services create visually stunning designs that communicate your brand message with impact. From marketing materials to digital assets, we craft designs that not only look beautiful but also drive engagement and conversions.',
+      icon: 'https://images.unsplash.com/photo-1626785774573-4b799315345d?w=400',
+      mediaGallery: [
+        'https://images.unsplash.com/photo-1626785774573-4b799315345d?w=800',
+        'https://images.unsplash.com/photo-1609921212029-bb5a28e60960?w=800',
+      ],
+      keyBenefits: [
+        'Custom design solutions',
+        'Brand consistency',
+        'Print & digital formats',
+        'Creative conceptualization',
+        'Fast turnaround time'
+      ],
+    ),
   ];
 
   static List<PortfolioItem> portfolioItems = [
@@ -202,6 +238,34 @@ class StaticData {
       mediaGallery: [
         'https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800',
         'https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=800',
+      ],
+    ),
+    PortfolioItem(
+      id: '7',
+      title: 'Corporate Video Production',
+      category: 'Video Editing',
+      clientName: 'InnovateTech Corp',
+      industry: 'Technology',
+      beforeImage: 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600',
+      afterImage: 'https://images.unsplash.com/photo-1551818255-e6e10975cd17?w=600',
+      description: 'Professional corporate video series that increased brand awareness by 180% and improved customer engagement.',
+      mediaGallery: [
+        'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=800',
+        'https://images.unsplash.com/photo-1551818255-e6e10975cd17?w=800',
+      ],
+    ),
+    PortfolioItem(
+      id: '8',
+      title: 'Marketing Collateral Design',
+      category: 'Graphic Design',
+      clientName: 'Luxury Lifestyle Brand',
+      industry: 'Retail',
+      beforeImage: 'https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600',
+      afterImage: 'https://images.unsplash.com/photo-1609921212029-bb5a28e60960?w=600',
+      description: 'Complete marketing collateral redesign that elevated brand perception and increased sales by 120%.',
+      mediaGallery: [
+        'https://images.unsplash.com/photo-1626785774573-4b799315345d?w=800',
+        'https://images.unsplash.com/photo-1609921212029-bb5a28e60960?w=800',
       ],
     ),
   ];

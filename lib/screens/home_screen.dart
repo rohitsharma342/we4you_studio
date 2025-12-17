@@ -107,7 +107,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         borderRadius: BorderRadius.circular(12),
                       ),
                       child: const Icon(
-                        Icons.dynamic_feed,
+                        Icons.auto_awesome,
                         color: Colors.white,
                         size: 28,
                       ),
@@ -308,9 +308,26 @@ class _HomeScreenState extends State<HomeScreen> {
                   height: 200,
                   child: ListView.builder(
                     scrollDirection: Axis.horizontal,
-                    itemCount: 3,
+                    itemCount: 4,
                     itemBuilder: (context, index) {
                       final service = StaticData.services[index];
+                      IconData serviceIcon;
+                      switch (index) {
+                        case 0:
+                          serviceIcon = Icons.trending_up;
+                          break;
+                        case 1:
+                          serviceIcon = Icons.share;
+                          break;
+                        case 2:
+                          serviceIcon = Icons.web;
+                          break;
+                        case 3:
+                          serviceIcon = Icons.palette;
+                          break;
+                        default:
+                          serviceIcon = Icons.business_center;
+                      }
                       return AnimationConfiguration.staggeredList(
                         position: index,
                         duration: const Duration(milliseconds: 600),
@@ -343,7 +360,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                                 borderRadius: BorderRadius.circular(8),
                                               ),
                                               child: Icon(
-                                                Icons.business_center,
+                                                serviceIcon,
                                                 color: AppColors.primaryColor,
                                                 size: 20,
                                               ),
